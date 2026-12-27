@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.*/
+!.gitignore
+plotting/figures/
+plotting/generated/*
+!plotting/generated/ka-table.tex
+!plotting/generated/every-condition-*.csv
